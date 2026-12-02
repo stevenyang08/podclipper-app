@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>podclipper</title>
+<meta name="description" content="podclipper is a private tool that cuts short clips from podcast episodes and uploads them to its operator's own YouTube channel.">
+<style>
+  :root { color-scheme: light dark; --ink: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --accent: #c98a1b; --line: #e3e3e3; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --muted: #a8a8a8; --bg: #141414; --accent: #f2b33d; --line: #2c2c2c; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h1::after { content: ""; display: block; width: 48px; height: 4px; margin-top: 14px; background: var(--accent); border-radius: 2px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p, li { color: var(--ink); }
+  .lede { font-size: 19px; color: var(--muted); margin-top: 20px; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>podclipper</h1>
+  <p class="lede">A private tool that cuts short clips from podcast episodes and publishes them to its operator's own YouTube channel.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Finds a self-contained moment in a new podcast episode and cuts it into a clip with captions, a title card and a thumbnail.</li>
+    <li>Uploads the clip to the operator's own YouTube channel as a private video, checks that YouTube has processed it and found no copyright block, and makes it public only after the operator approves it.</li>
+    <li>Adds the clip to the channel's playlists and reads its view count for the operator's own reporting.</li>
+  </ul>
+
+  <h2>Who uses it</h2>
+  <p>podclipper is not a public service and there is no sign-up. It runs on its operator's computer and signs in only to the operator's own YouTube channel through Google's sign-in page.</p>
+
+  <h2>Google sign-in and your data</h2>
+  <p>podclipper uses YouTube API Services to upload and manage videos on the operator's channel. What it accesses, where that data is kept and how to revoke access are described in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> &middot; Contact: <a href="mailto:theshortversionclips@gmail.com">theshortversionclips@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
